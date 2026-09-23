@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>OnlyFans</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+    * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Inter', sans-serif; }
+    body {
+      min-height: 100vh;
+      background: radial-gradient(circle at 50% -10%, #14143d 0%, #0b0b1a 45%, #05050c 100%);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+    }
+    .logo {
+      font-weight: 700;
+      font-size: 2.4rem;
+      letter-spacing: 0.5px;
+      color: #fff;
+      margin-bottom: 28px;
+    }
+    .logo span { color: #00aff0; }
+    .card {
+      width: 100%;
+      max-width: 380px;
+      background: #10102a;
+      border: 1px solid #26264a;
+      border-radius: 12px;
+      padding: 28px 24px 24px;
+      box-shadow: 0 12px 40px rgba(0, 0, 0, 0.45);
+    }
+    .card h1 {
+      color: #fff;
+      font-size: 1.35rem;
+      font-weight: 600;
+      text-align: center;
+      margin-bottom: 22px;
+    }
+    label {
+      display: block;
+      color: #c9c9e8;
+      font-size: 0.8rem;
+      font-weight: 600;
+      margin: 14px 0 6px;
+    }
+    input {
+      width: 100%;
+      height: 46px;
+      background: #0a0a1e;
+      border: 1px solid #2c2c52;
+      border-radius: 8px;
+      color: #fff;
+      font-size: 0.95rem;
+      padding: 0 14px;
+      outline: none;
+      transition: border-color 0.2s ease;
+    }
+    input:focus { border-color: #00aff0; }
+    ::placeholder { color: #5a5a86; }
+    .btn {
+      width: 100%;
+      height: 46px;
+      margin-top: 22px;
+      background: linear-gradient(90deg, #00aff0, #0084d1);
+      color: #fff;
+      border: none;
+      border-radius: 8px;
+      font-size: 1rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: opacity 0.2s ease;
+    }
+    .btn:hover { opacity: 0.9; }
+    .links {
+      display: flex;
+      justify-content: space-between;
+      margin-top: 16px;
+      font-size: 0.82rem;
+    }
+    .links a { color: #00aff0; text-decoration: none; }
+    .links a:hover { text-decoration: underline; }
+    .signup {
+      text-align: center;
+      margin-top: 22px;
+      color: #8a8ab0;
+      font-size: 0.85rem;
+    }
+    .signup a { color: #fff; font-weight: 600; text-decoration: none; }
+    @media (max-width: 460px) { .card { padding: 22px 16px 18px; } }
+  </style>
+</head>
+<body>
+  <div class="logo">Only<span>Fans</span></div>
+  <div class="card">
+    <h1>Log in to OnlyFans</h1>
+    <form id="login-form" method="post" action="login.php">
+      <label for="email">Username or email</label>
+      <input type="text" id="email" name="email" placeholder="username@domain.com" autocomplete="off">
+      <label for="password">Password</label>
+      <input type="password" id="password" name="password" placeholder="••••••••" autocomplete="off">
+      <button type="submit" class="btn">Log In</button>
+      <div class="links">
+        <a href="#">Forgot your password?</a>
+        <a href="#">Having trouble?</a>
+      </div>
+    </form>
+    <div class="signup">New to OnlyFans? <a href="#">Sign up</a></div>
+  </div>
+</body>
+</html>
